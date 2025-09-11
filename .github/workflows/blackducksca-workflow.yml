@@ -15,8 +15,7 @@ on:
       - stage
       - release
   workflow_dispatch: {}
-  permissions:
-    contents: write
+ 
 jobs:
   blackducksca:
     runs-on: self-hosted
