@@ -25,9 +25,8 @@ jobs:
         id: black-duck-security-scan
         uses: blackduck-inc/black-duck-security-scan@v2
         env:
-         DETECT_BLACKDUCK_SIGNATURE_SCANNER_SNIPPET_MATCHING: SNIPPET_MATCHING
          DETECT_ACCURACY_REQUIRED: ALL
-         DETECT_PROJECT_VERSION_NAME: comprehensive_snippet_all
+         DETECT_PROJECT_VERSION_NAME: comprehensive_all
         with:
           blackducksca_url: ${{ vars.BLACKDUCKSCA_URL }}
           blackducksca_token: ${{ secrets.BLACKDUCKSCA_TOKEN }}
